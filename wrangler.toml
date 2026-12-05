@@ -1,0 +1,7 @@
+name = "bdris-ubrn-api"
+main = "worker.js"
+compatibility_date = "2026-12-05"
+
+[[kv_namespaces]]
+binding = "API_KV"
+id = "015f8f15a2e240238e66d371b239f8af"
